@@ -11,8 +11,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "weather-station-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_name": "weather-station",
+      "database_id": "f00f2cc7-3272-407b-815d-d96d0d94bce9",
       "migrations_dir": "migrations"
     }
   ],
