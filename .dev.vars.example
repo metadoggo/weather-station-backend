@@ -1,0 +1,3 @@
+DEVICE_API_KEY=change-me-device-api-key
+DASHBOARD_PASSWORD=change-me-dashboard-password
+SESSION_SECRET=change-me-random-session-secret
