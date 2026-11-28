@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.18.0",
   "scripts": {
     "dev": "wrangler dev --ip 0.0.0.0 --port 8787",
     "types": "wrangler types",
