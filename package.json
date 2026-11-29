@@ -8,7 +8,8 @@
     "dev": "wrangler dev --ip 0.0.0.0 --port 8787",
     "types": "wrangler types",
     "typecheck": "tsc --noEmit",
-    "db:migrate:local": "wrangler d1 migrations apply weather-station-db --local",
+    "db:migrate:local": "wrangler d1 migrations apply weather-station --local",
+    "db:migrate:remote": "wrangler d1 migrations apply weather-station --remote",
     "test": "vitest run"
   },
   "devDependencies": {
