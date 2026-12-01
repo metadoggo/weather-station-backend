@@ -3,7 +3,6 @@
 // Runtime types generated with workerd@1.20261127.1 2025-09-06 nodejs_compat
 interface __BaseEnv_Env {
 	DB: D1Database;
-	DEVICE_API_KEY: string;
 	DASHBOARD_PASSWORD: string;
 	SESSION_SECRET: string;
 	STATION_HUB: DurableObjectNamespace<import("./src/index").StationHub>;
@@ -20,7 +19,7 @@ type StringifyValues<EnvType extends Record<string, unknown>> = {
 	[Binding in keyof EnvType]: EnvType[Binding] extends string ? EnvType[Binding] : string;
 };
 declare namespace NodeJS {
-	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, "DEVICE_API_KEY" | "DASHBOARD_PASSWORD" | "SESSION_SECRET">> {}
+	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, "DASHBOARD_PASSWORD" | "SESSION_SECRET">> {}
 }
 declare module "*.txt" {
 	const value: string;

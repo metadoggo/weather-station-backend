@@ -1,5 +1,7 @@
 /// <reference types="@cloudflare/vitest-pool-workers" />
 
 declare module 'cloudflare:test' {
-  interface ProvidedEnv extends Env {}
+  interface ProvidedEnv extends Env {
+    TEST_MIGRATIONS: D1Migration[];
+  }
 }

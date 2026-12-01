@@ -25,6 +25,11 @@ export interface StationStatus {
   updated_at: number;
 }
 
+export interface StationListItem extends StationStatus {
+  has_key: boolean;
+  key_created_at: number | null;
+}
+
 export interface PresenceInterval {
   start: number;
   end: number;

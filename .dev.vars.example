@@ -1,3 +1,10 @@
-DEVICE_API_KEY=change-me-device-api-key
 DASHBOARD_PASSWORD=change-me-dashboard-password
-SESSION_SECRET=change-me-random-session-secret
+# Must be at least 32 characters and differ from DASHBOARD_PASSWORD (openssl rand -hex 32).
+SESSION_SECRET=change-me-random-session-secret-at-least-32-chars
+# Optional: bump to revoke every existing dashboard session (default "1").
+# SESSION_VERSION=1
+# Optional: maximum number of stations that can be created by issuing station keys (default 20).
+# MAX_STATIONS=20
+# Optional: extra origins (comma-separated) allowed to call mutating dashboard endpoints,
+# besides the request URL's own origin. Only needed if the dashboard is not on the same origin.
+# ALLOWED_ORIGINS=https://dashboard.example.com
